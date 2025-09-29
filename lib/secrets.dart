@@ -1,0 +1,1 @@
+const String kAqiToken = '66f65c1fb5bc4ee678fc6fb530ea76c30d42e7a9';
